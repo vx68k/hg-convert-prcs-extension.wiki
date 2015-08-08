@@ -1,6 +1,6 @@
 # About this GitHub clone
 
-This repository is a manual clone from [Bitbucket][] just for reference and is probably *not up-to-date*.
+This repository is a *manual* clone from [Bitbucket][] just for reference and might be *out of date*.
 Please visit the [Bitbucket repository](https://bitbucket.org/kazssym/hgext-convertprcs) for the latest changes and issues.
 
 [Bitbucket]: <https://bitbucket.org/>
