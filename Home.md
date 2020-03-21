@@ -1,11 +1,7 @@
-# About this GitHub clone
+# About this repository and wiki
 
-This repository is a *manual* clone from [Bitbucket][] just for reference and might be *out of date*.
-Please visit the [Bitbucket repository](https://bitbucket.org/kazssym/hgext-convertprcs) for the latest changes and issues.
+This repository contains the source code for the [ConvertPRCS extension][] for [Mercurial][] and
+this wiki describes the repository.
 
-[Bitbucket]: <https://bitbucket.org/>
-
-## Making a pull request
-
-Please *do not* make a pull request on GitHub but on [Bitbucket][] instead if possible.
-Otherwise, the author might fail to merge your changes correctly.
+[Mercurial]: <http://mercurial.selenic.com/>
+[ConvertPRCS extension]: <http://mercurial.selenic.com/wiki/ConvertPrcsExtension>
