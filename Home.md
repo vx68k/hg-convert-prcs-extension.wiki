@@ -1,4 +1,4 @@
-# About this repository and wiki
+# Notes
 
 This repository contains the source code for the [ConvertPRCS extension][] for [Mercurial][] and
 this wiki describes the repository.
