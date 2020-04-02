@@ -1,6 +1,6 @@
 # Notes
 
-This repository contains the source code for the [ConvertPRCS extension][] for [Mercurial][] and
+This repository contains the source code for the [`convert_prcs` extension][ConvertPRCS extension] for [Mercurial][] and
 this wiki describes the repository.
 
 [Mercurial]: <http://mercurial.selenic.com/>
